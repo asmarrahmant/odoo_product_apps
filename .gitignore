@@ -1,0 +1,17 @@
+# Python cache
+*.py[cod]
+__pycache__/
+
+# VS Code
+.vscode/
+
+# Python packages
+*.egg-info
+
+# JavaScript tooling
+node_modules
+jsconfig.json
+tsconfig.json
+package-lock.json
+package.json
+.husky
